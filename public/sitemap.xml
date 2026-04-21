@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://learnwithyamii.com/</loc>
+    <lastmod>2024-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/logo.jpeg</image:loc>
+      <image:title>LearnWithYamii Logo</image:title>
+      <image:caption>Yamini - Freelance Web Developer Logo</image:caption>
+    </image:image>
+  </url>
+
+  <!-- About Section -->
+  <url>
+    <loc>https://learnwithyamii.com/#about</loc>
+    <lastmod>2024-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/about/passion.jpeg</image:loc>
+      <image:title>Passion for Web Development</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/about/purpose.jpg</image:loc>
+      <image:title>Purpose - Helping Small Businesses</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/about/growth.png</image:loc>
+      <image:title>Growth and Learning</image:title>
+    </image:image>
+  </url>
+
+  <!-- Services Section -->
+  <url>
+    <loc>https://learnwithyamii.com/#services</loc>
+    <lastmod>2024-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/SmallBusinessWebDesig.webp</image:loc>
+      <image:title>Small Business Web Design</image:title>
+      <image:caption>Custom website design for small businesses</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/SEO.jpg</image:loc>
+      <image:title>SEO Services</image:title>
+      <image:caption>Basic SEO optimization for better search visibility</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/Mobile.webp</image:loc>
+      <image:title>Mobile Responsive Design</image:title>
+      <image:caption>Websites that work perfectly on mobile devices</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/learning.png</image:loc>
+      <image:title>Learning Fast Loading</image:title>
+      <image:caption>Optimizing website speed and performance</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/time.jpeg</image:loc>
+      <image:title>Dedicated Time</image:title>
+      <image:caption>Full attention and effort for every project</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://learnwithyamii.com/src/assets/images/services/honest.jpeg</image:loc>
+      <image:title>Honest Communication</image:title>
+      <image:caption>Transparent communication about capabilities</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Contact Section -->
+  <url>
+    <loc>https://learnwithyamii.com/#contact</loc>
+    <lastmod>2024-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Problem Section -->
+  <url>
+    <loc>https://learnwithyamii.com/#problem</loc>
+    <lastmod>2024-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

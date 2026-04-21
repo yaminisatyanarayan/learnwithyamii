@@ -1,0 +1,135 @@
+.stages {
+  background: var(--color-dark-bg);
+  padding: var(--spacing-3xl) 0;
+}
+
+.stagesHeader {
+  margin-bottom: var(--spacing-3xl);
+}
+
+.stagesHeading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--spacing-md);
+  background: linear-gradient(90deg, #fff, #808080, #fff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.stagesSubheading {
+  font-size: 1.125rem;
+  color: var(--color-gray);
+  max-width: 600px;
+}
+
+.stagesContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-3xl);
+  align-items: center;
+}
+
+.stagesCards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.stageCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.stageCard:hover,
+.stageCard.active {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.stageTitle {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-white);
+}
+
+.stageDescription p {
+  color: var(--color-gray);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+}
+
+.stageDescription .highlight {
+  color: var(--color-white);
+  font-weight: var(--font-weight-semibold);
+}
+
+.stagesVisual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px;
+  perspective: 1000px;
+}
+
+.rotatingCards {
+  position: relative;
+  width: 400px;
+  height: 500px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease-in-out;
+}
+
+.rotateCard {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+
+.rotateCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .stagesContent {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+  }
+  
+  .rotatingCards {
+    width: 300px;
+    height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .stageCard {
+    padding: var(--spacing-md);
+  }
+  
+  .stageTitle {
+    font-size: 1.25rem;
+  }
+  
+  .rotatingCards {
+    width: 250px;
+    height: 350px;
+  }
+}
